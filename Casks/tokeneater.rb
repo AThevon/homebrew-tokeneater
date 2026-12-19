@@ -1,6 +1,6 @@
 cask "tokeneater" do
-  version "7.0.0"
-  sha256 "ef93042a4ead43f650ebe80daf63936efe222aa1e843226d2eb12ac9d2d1b69a"
+  version "7.0.1"
+  sha256 "a045fc4e7b24dab781a949a6b69d9472e484d315b9adf69707268feed9aff321"
 
   url "https://github.com/AThevon/TokenEater/releases/download/v#{version}/TokenEater.dmg"
   name "TokenEater"
